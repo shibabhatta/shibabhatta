@@ -92,8 +92,7 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - Exploring Deep Learning.
 - Understanding AI applications.
 
-\</td>
-\<td width="50%">
+\</td> \<td width="50%">
 
 ### 🐍 Python Programming
 
@@ -103,11 +102,7 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - Data visualization.
 - Data analysis.
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%">
+\</td> \</tr> \<tr> \<td width="50%">
 
 ### 📊 Mathematics & Statistics
 
@@ -117,8 +112,7 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - Calculus.
 - Mathematical foundations of ML.
 
-\</td>
-\<td width="50%">
+\</td> \<td width="50%">
 
 ### 💻 Software Development
 
@@ -128,9 +122,7 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - React.js and Next.js.
 - Git and GitHub.
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 ---
 
@@ -171,9 +163,7 @@ I believe in learning through building. I use practical projects to improve my p
 
 \<div align="center">
 
-\<a href="[https://github.com/shibabhatta?tab=repositories](https://github.com/shibabhatta?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Explore%20All%20Projects-0077B5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-0077B5?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+\<a href="[https://github.com/shibabhatta?tab=repositories](https://github.com/shibabhatta?tab=repositories)"> \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-0077B5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-0077B5?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
 \</div>
 
