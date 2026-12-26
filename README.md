@@ -190,9 +190,9 @@ I believe in learning through building. I use practical projects to improve my p
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shibabhatta&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=shibabhatta&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shibabhatta&layout=compact&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shibabhatta&layout=compact&theme=github_dark&hide_border=true" />
 
 <br/><br/>
 
@@ -206,7 +206,7 @@ I believe in learning through building. I use practical projects to improve my p
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shibabhatta&theme=github-compact&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shibabhatta&theme=github-compact&hide_border=true&area=true" width="100%" />
 
 </div>
 
