@@ -1,24 +1,27 @@
-\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B5,100:00C9FF&height=220&section=header&text=SHIBA%20BHATTA&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=IT%20Student%20%7C%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:0077B5,100:00C9FF\&height=220\&section=header\&text=SHIBA%20BHATTA\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=IT%20Student%20%7C%20Developer%20%7C%20AI%2FML%20Enthusiast\&descAlignY=60\&descSize=17)" width="100%"/>
+<div align="center">
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B5,100:00C9FF&height=220&section=header&text=SHIBA%20BHATTA&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=IT%20Student%20%7C%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=17" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00C9FF\&center=true\&vCenter=true\&width=700\&lines=Hello%2C+I)'m+Shiba+Bhatta+%F0%9F%91%8B;Exploring+Artificial+Intelligence+%26+Machine+Learning;Learning+Python+for+AI%2FML;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+<br/>
 
-\<br/>\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Hello%2C+I%27m+Shiba+Bhatta+%F0%9F%91%8B;Exploring+Artificial+Intelligence+%26+Machine+Learning;Learning+Python+for+AI%2FML;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
 
-\<a href="[https://github.com/shibabhatta](https://github.com/shibabhatta)">
-\<img src="[https://img.shields.io/badge/GitHub-shibabhatta-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-shibabhatta-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://www.shibabhatta.com.np](https://www.shibabhatta.com.np)">
-\<img src="[https://img.shields.io/badge/Website-Visit-0077B5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-Visit-0077B5?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:shibabhatta258\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<br/><br/>
 
-\</div>
+<a href="https://github.com/shibabhatta">
+<img src="https://img.shields.io/badge/GitHub-shibabhatta-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.shibabhatta.com.np">
+<img src="https://img.shields.io/badge/Website-Visit-0077B5?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="mailto:shibabhatta258@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
@@ -42,47 +45,51 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,js](https://skillicons.dev/icons?i=python,c,cpp,java,js)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js" />
+</p>
 
 ### 🤖 AI & Machine Learning
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch](https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+</p>
 
 ### 📊 Data Science & Analysis
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=numpy,pandas,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,matplotlib)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
 ### 🌐 Web Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express" />
+</p>
 
 ### 🗄️ Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
 
 ### 🔧 Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter](https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter" />
+</p>
 
 ---
 
 ## 🚀 Current Focus
 
-\<table>
-\<tr>
-\<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
 ### 🤖 Artificial Intelligence & ML
 
@@ -92,7 +99,8 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - Exploring Deep Learning.
 - Understanding AI applications.
 
-\</td> \<td width="50%">
+</td>
+<td width="50%">
 
 ### 🐍 Python Programming
 
@@ -102,7 +110,11 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - Data visualization.
 - Data analysis.
 
-\</td> \</tr> \<tr> \<td width="50%">
+</td>
+</tr>
+
+<tr>
+<td width="50%">
 
 ### 📊 Mathematics & Statistics
 
@@ -112,7 +124,8 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - Calculus.
 - Mathematical foundations of ML.
 
-\</td> \<td width="50%">
+</td>
+<td width="50%">
 
 ### 💻 Software Development
 
@@ -122,7 +135,9 @@ I'm passionate about programming, mathematics, statistics, and exploring emergin
 - React.js and Next.js.
 - Git and GitHub.
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -161,62 +176,71 @@ Artificial Intelligence Applications
 
 I believe in learning through building. I use practical projects to improve my programming, problem-solving and technical skills.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/shibabhatta?tab=repositories](https://github.com/shibabhatta?tab=repositories)"> \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-0077B5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-0077B5?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/shibabhatta?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-0077B5?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=shibabhatta&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=shibabhatta\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shibabhatta&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shibabhatta&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shibabhatta\&layout=compact\&theme=github_dark\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shibabhatta&layout=compact&theme=github_dark&hide_border=true" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="65%" src="[https://streak-stats.demolab.com?user=shibabhatta&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=shibabhatta\&theme=github-dark-blue\&hide_border=true)" />
+<img width="65%" src="https://streak-stats.demolab.com?user=shibabhatta&theme=github-dark-blue&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shibabhatta&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=shibabhatta\&theme=github-compact\&hide_border=true\&area=true)" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shibabhatta&theme=github-compact&hide_border=true&area=true" width="100%" />
 
-\</div>
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/shibabhatta](https://github.com/shibabhatta)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/shibabhatta">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://www.shibabhatta.com.np](https://www.shibabhatta.com.np)"> \<img src="[https://img.shields.io/badge/Website-0077B5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-0077B5?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
+<a href="https://www.shibabhatta.com.np">
+<img src="https://img.shields.io/badge/Website-0077B5?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
-\<a href="mailto\:shibabhatta258\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<a href="mailto:shibabhatta258@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 Learn. Explore. Innovate. Build.
 
-\<img src="[https://komarev.com/ghpvc/?username=shibabhatta&label=PROFILE%20VIEWS&color=0077B5&style=for-the-badge](https://komarev.com/ghpvc/?username=shibabhatta\&label=PROFILE%20VIEWS\&color=0077B5\&style=for-the-badge)" />
+<img src="https://komarev.com/ghpvc/?username=shibabhatta&label=PROFILE%20VIEWS&color=0077B5&style=for-the-badge" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:0D1117&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9FF,100:0D1117\&height=120\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:0D1117&height=120&section=footer" width="100%" />
 
-\</div>
+</div>
+```
